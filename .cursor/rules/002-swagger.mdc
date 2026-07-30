@@ -1,0 +1,22 @@
+---
+description: Organización del proyecto
+alwaysApply: true
+---
+
+Todo módulo debe seguir esta estructura.
+
+module/
+
+controller/
+
+service/
+
+dto/
+
+entities/
+
+interfaces/
+
+tests/
+
+Nunca crear archivos fuera de esta estructura sin justificarlo.

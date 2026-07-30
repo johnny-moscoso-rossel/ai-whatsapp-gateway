@@ -1,0 +1,16 @@
+---
+description: Swagger obligatorio
+alwaysApply: true
+---
+
+Todos los endpoints deben incluir:
+
+@ApiTags()
+
+@ApiOperation()
+
+@ApiResponse()
+
+DTO documentados.
+
+Nunca crear endpoints sin Swagger.

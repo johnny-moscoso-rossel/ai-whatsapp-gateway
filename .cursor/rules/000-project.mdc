@@ -1,0 +1,51 @@
+---
+description: Reglas generales del proyecto
+alwaysApply: true
+---
+
+# AI WhatsApp Gateway
+
+Este proyecto debe seguir siempre las siguientes reglas.
+
+## Arquitectura
+
+- Arquitectura Hexagonal.
+- SOLID.
+- Clean Architecture.
+- Dependency Injection.
+- Domain First.
+
+## TypeScript
+
+- strict=true
+- Nunca usar any.
+- Preferir readonly.
+- Interfaces antes que clases cuando aplique.
+- Tipado explícito.
+
+## NestJS
+
+- Controllers sin lógica.
+- Servicios pequeños.
+- DTO obligatorio.
+- Validación con class-validator.
+- Swagger obligatorio.
+- ConfigModule global.
+- HttpModule para clientes HTTP.
+
+## Calidad
+
+- Máximo 200 líneas por archivo.
+- Métodos privados al final.
+- Código autodocumentado.
+- Evitar comentarios innecesarios.
+
+## Testing
+
+- Cada servicio debe ser testeable.
+- Evitar dependencias estáticas.
+
+## Git
+
+- Commits pequeños.
+- Conventional Commits.
